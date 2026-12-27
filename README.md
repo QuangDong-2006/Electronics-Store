@@ -1,4 +1,4 @@
-﻿# ElectroHub - Electronics Marketplace
+# ElectroHub - Electronics Marketplace
 
 Electronics marketplace built with Next.js, Express, Prisma and MySQL. The application separates buyer, seller and admin workflows and exposes a REST API for catalog, orders, seller operations and notifications.
 
